@@ -10,7 +10,7 @@
 	- any change (file add, delete, text content change) in that folder (git repo) 
 		- git add -- all : staging changes for commit
 		- git commit -m "short which describe the change" 
-		- gheigcie
+		
 - GitHub
 - Web basic
 - Static site 
