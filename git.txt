@@ -11,5 +11,6 @@
 		- git add -- all : staging changes for comit
 		- git comit -m "short which describe the change"  
 - GitHub
+	hello
 - Web basic
 - Static site 
