@@ -11,6 +11,8 @@
 		- git add -- all : staging changes for commit
 		- git commit -m "short which describe the change" 
 		
+- class work 
+	- add Fwu.txt to the repo and stage and commit the changes
 - GitHub
 - Web basic
 - Static site 
