@@ -13,6 +13,7 @@
 		
 - class work 
 	- add Fwu.txt to the repo and stage and commit the changes
+	- add another image file fwu.png to the repo and commit
 - GitHub
 - Web basic
 - Static site 
