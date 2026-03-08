@@ -8,9 +8,9 @@
 		- git config user .email
 		- git config user .name
 	- any change (file add, delete, text content change) in that folder (git repo) 
-		- git add -- all : staging changes for comit
-		- git comit -m "short which describe the change"  
+		- git add -- all : staging changes for commit
+		- git commit -m "short which describe the change" 
+		- gheigcie
 - GitHub
-	hello
 - Web basic
 - Static site 
